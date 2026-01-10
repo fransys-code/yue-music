@@ -1,0 +1,63 @@
+# YuE Genre Prompts Examples
+# ===========================
+# Use these as inspiration for your music generation
+
+# POP
+pop catchy female vocal energetic bright synth uplifting
+pop acoustic male vocal emotional warm guitar
+pop dance electronic female vocal upbeat club
+
+# ROCK
+rock electric guitar drums powerful male vocal energetic
+rock alternative indie female vocal melancholic atmospheric
+rock classic 70s guitar solo male vocal powerful
+
+# ELECTRONIC
+electronic dance bass synth upbeat female vocal club
+electronic ambient atmospheric soft pads dreamy
+electronic synthwave retro 80s nostalgic driving
+
+# LOFI / CHILL
+lofi chill ambient piano soft focus beats relaxing
+lofi hip-hop jazzy samples warm nostalgic study
+lofi bedroom pop soft vocal intimate dreamy
+
+# JAZZ
+jazz smooth piano saxophone relaxed warm male vocal
+jazz fusion electric piano drums energetic complex
+jazz vocal female swing classic elegant
+
+# R&B / SOUL
+rnb smooth soulful emotional female vocal piano
+rnb modern trap beats male vocal melodic
+soul gospel powerful female vocal uplifting choir
+
+# HIP-HOP / RAP
+hiphop trap bass 808 male vocal aggressive
+hiphop boom bap old school samples male vocal
+hiphop melodic autotune emotional female vocal
+
+# METAL / HARD ROCK
+metal heavy aggressive guitar fast drums screaming
+metal progressive complex time signatures clean vocal
+metalcore breakdown heavy emotional clean and scream
+
+# ACOUSTIC / FOLK
+acoustic guitar fingerpicking soft male vocal intimate
+folk storytelling warm acoustic female vocal
+country acoustic guitar twang male vocal americana
+
+# INSTRUMENTAL / AMBIENT
+ambient atmospheric drone soft minimal focus
+instrumental piano classical emotional dramatic
+cinematic orchestral epic dramatic powerful
+
+# WORLD / ETHNIC
+latin reggaeton dancehall tropical female vocal
+asian traditional modern fusion atmospheric
+african rhythmic percussion energetic world
+
+# CODING / FOCUS MUSIC (minimal vocals)
+lofi chill ambient electronic piano soft focus beats
+ambient minimal electronic soft atmospheric deep
+synthwave retro electronic driving focus

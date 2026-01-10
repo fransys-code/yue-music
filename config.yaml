@@ -1,0 +1,116 @@
+# YuE Music Generator - OVH Cloud Configuration
+# ==============================================
+# Configuration pour déployer YuE sur une instance GPU OVH
+
+# OVH Cloud Settings
+ovh:
+  # Région OVH (GRA9 a les GPU A10 disponibles)
+  region: "GRA9"
+
+  # Flavor GPU recommandé
+  # Options disponibles:
+  #   - a10-45: NVIDIA A10 24GB (~$1.00/h) - Recommandé
+  #   - l4-1-gpu: NVIDIA L4 24GB (~$0.91/h) - Bon rapport qualité/prix
+  #   - ai1-le-1-GPU: V100S 32GB (~$1.01/h) - Éligible Startup Program
+  flavor: "a10-45"
+
+  # Image système
+  image: "Ubuntu 24.04"
+
+  # Nom par défaut de l'instance
+  instance_name: "yue-gpu"
+
+# Instance SSH
+ssh:
+  user: "ubuntu"
+  key_name: "yue-key"
+  # Port SSH (défaut: 22)
+  port: 22
+
+# YuE Configuration
+yue:
+  # Repository source
+  repo_url: "https://github.com/deepbeepmeep/YuEGP"
+
+  # Répertoire d'installation sur le serveur
+  install_dir: "/home/ubuntu/YuEGP"
+
+  # Environnement virtuel Python
+  venv_dir: "/home/ubuntu/yue-env"
+
+  # Version Python requise (3.10+ recommandé, 3.12 fonctionne)
+  python_version: "3.12"
+
+# Génération de musique
+generation:
+  # Profil VRAM (1=16GB+, 3=12GB, 4=10GB, 5=6GB)
+  # Avec A10 (24GB), utiliser profile 1
+  profile: 1
+
+  # Nombre de segments à générer (plus = plus long)
+  # 2 segments ≈ 24 secondes de musique
+  run_n_segments: 2
+
+  # Tokens maximum par segment
+  max_new_tokens: 3000
+
+  # Utiliser SDPA au lieu de FlashAttention
+  # (FlashAttention nécessite une installation séparée)
+  use_sdpa: true
+
+  # Index GPU (0 pour le premier GPU)
+  cuda_idx: 0
+
+# Modèles HuggingFace
+models:
+  # Stage 1: Génération de tokens musicaux
+  stage1: "m-a-p/YuE-s1-7B-anneal-en-cot"
+
+  # Stage 2: Raffinement
+  stage2: "m-a-p/YuE-s2-1B-general"
+
+  # Codec audio
+  xcodec: "m-a-p/xcodec_mini_infer"
+
+# Dépendances Python
+dependencies:
+  pytorch: "torch==2.6.0"
+  transformers: "transformers==4.38.2"  # Version compatible
+  other:
+    - "ovh"
+    - "omegaconf"
+    - "tensorboard"
+    - "matplotlib"
+    - "librosa"
+    - "soundfile"
+    - "einops"
+    - "torchaudio"
+    - "descript-audiotools"
+    - "descript-audio-codec"
+    - "gradio"
+    - "mmgp"
+
+# Estimation des coûts
+costs:
+  # Prix par heure (approximatif)
+  a10_per_hour: 1.00
+  l4_per_hour: 0.91
+  v100s_per_hour: 1.01
+
+  # Temps moyen par génération (2 segments, profile 1)
+  generation_time_minutes: 12
+
+  # Coût estimé par chanson
+  estimated_cost_per_song: 0.20
+
+# Sortie
+output:
+  # Répertoire local pour les musiques générées
+  local_dir: "~/musics"
+
+  # Structure de sortie sur le serveur
+  server_dir: "/home/ubuntu/YuEGP/output"
+
+  # Formats générés
+  formats:
+    - "mp3"  # Mix final + stems

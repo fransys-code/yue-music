@@ -1,0 +1,149 @@
+# YuE Lyrics Format Examples
+# ==========================
+
+# ===========================================
+# EXAMPLE 1: Standard Song Structure
+# ===========================================
+
+[verse]
+Walking down the empty street
+Moonlight dancing at my feet
+Every shadow tells a story
+Of the love we used to keep
+
+[chorus]
+But I'm still holding on
+To everything we had
+Even though you're gone
+I can't feel that bad
+
+[verse]
+Pictures fading on the wall
+Memories of when we had it all
+Time keeps moving ever forward
+But my heart still hears your call
+
+[chorus]
+But I'm still holding on
+To everything we had
+Even though you're gone
+I can't feel that bad
+
+[bridge]
+Maybe someday we will find
+A way to leave the past behind
+Until then I'll keep on dreaming
+Of the love that we designed
+
+[outro]
+Holding on
+Still holding on
+
+
+# ===========================================
+# EXAMPLE 2: Instrumental / Minimal Vocals
+# Use this format for coding/focus music
+# ===========================================
+
+[verse]
+La la la la la
+Mmm mmm mmm mmm
+Doo doo doo doo
+Hmm hmm hmm
+
+[chorus]
+Ooh ooh ooh ooh
+Na na na na
+Mmm mmm mmm
+Doo doo doo
+
+[outro]
+La la la
+Mmm mmm
+Hmm
+
+
+# ===========================================
+# EXAMPLE 3: Short Format (1 minute track)
+# ===========================================
+
+[verse]
+One simple verse
+Just a few lines
+Keep it short
+
+[chorus]
+Short and sweet
+That's the beat
+Done
+
+
+# ===========================================
+# EXAMPLE 4: Extended Format (longer track)
+# ===========================================
+
+[intro]
+Ooh ooh ooh
+
+[verse]
+First verse goes here with your story
+Set the scene and build the mood
+Every line should flow together
+Like a river through the wood
+
+[pre-chorus]
+Building up to something more
+Can you feel it in your core
+
+[chorus]
+This is where the magic happens
+Catchy hook that sticks around
+Make it memorable and powerful
+Let the melody resound
+
+[verse]
+Second verse continues story
+Add more depth and emotion
+Take the listener on a journey
+Cross the vast and endless ocean
+
+[pre-chorus]
+Building up to something more
+Can you feel it in your core
+
+[chorus]
+This is where the magic happens
+Catchy hook that sticks around
+Make it memorable and powerful
+Let the melody resound
+
+[bridge]
+Change it up here
+New perspective appears
+Break the pattern
+Something different
+
+[chorus]
+This is where the magic happens
+Catchy hook that sticks around
+Make it memorable and powerful
+Let the melody resound
+
+[outro]
+Fade away now
+Softly singing
+Ooh ooh ooh
+The end
+
+
+# ===========================================
+# TIPS FOR BETTER RESULTS
+# ===========================================
+#
+# 1. Keep verses 4-8 lines each
+# 2. Chorus should be catchier and more repetitive
+# 3. Use simple words that are easy to sing
+# 4. Match syllable counts roughly between verses
+# 5. For instrumental, use "la", "mmm", "ooh", etc.
+# 6. Avoid complex or unusual words
+# 7. Section markers: [verse], [chorus], [bridge], [outro], [intro]

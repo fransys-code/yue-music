@@ -1,0 +1,56 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+ENV/
+env/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project specific
+output/
+*.mp3
+*.wav
+*.flac
+*.npy
+
+# Logs
+*.log
+nohup.out
+
+# Temporary files
+*.tmp
+*.temp
+.cache/
+
+# Credentials (never commit these!)
+.env
+.env.local
+.env.*.local
+.ovh/
+ovh.conf
+*.pem
+*.key
+credentials.json
+
+# Large model files
+*.pth
+*.ckpt
+*.safetensors
+*.bin
+
+# Jupyter
+.ipynb_checkpoints/
